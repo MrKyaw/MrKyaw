@@ -73,11 +73,11 @@ Runnable projects and architecture references. Results below summarize the lates
 ## 💻 Community Contributions
 
 | Project | Upstream contribution | Status |
-|---|---|---|
+| [**ClickHouse**](https://github.com/ClickHouse/ClickHouse) | [Fork](https://github.com/MrKyaw/ClickHouse) prepared · upstream PR in progress | 🟡 In progress |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#3390](https://github.com/confident-ai/deepeval/pull/3390) — five LLM-free production metrics<br>[#3411](https://github.com/confident-ai/deepeval/pull/3411) — retrieval, streaming, security, agent & text evaluation metrics<br>[#3653](https://github.com/confident-ai/deepeval/pull/3653) — Agent-as-a-Judge | 🟡 3 open PRs · awaiting review<br>Tests + documentation included |
 | [**promptfoo**](https://github.com/promptfoo/promptfoo) | [Fork](https://github.com/MrKyaw/promptfoo) prepared · upstream PR in progress | 🟡 In progress |
-| [**vLLM**](https://github.com/vllm-project/vllm) | [Fork](https://github.com/MrKyaw/vllm) prepared · upstream PR in progress | 🟡 In progress |
 | [**REA**](https://github.com/morluto/rea) | Contribution in progress | 🟡 In progress |
+| [**vLLM**](https://github.com/vllm-project/vllm) | [Fork](https://github.com/MrKyaw/vllm) prepared · upstream PR in progress | 🟡 In progress |
 
 ---
 
