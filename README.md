@@ -223,7 +223,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 
 ## 🧑‍🏫 Teaching, Mentoring & Community
 
-- **Part-Time Lecturer:** University of London · Murdoch University (Kaplan) · Metis · MAGES Institute · Lithan
+- **Part-Time Lecturer:** University of London · Murdoch University (Kaplan) · Metis · MAGES Institute · Lithan · Nanyang Technological University 
 - **Upskilled 200+ professionals** in AI/ML and data science development and deployment
 - **Project Advisor:** National Science and Technology Development Agency (2022–Aug 2024)
 - **Mentor:** AI Saturdays · DataKind · Omdena
