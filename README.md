@@ -173,6 +173,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 | Senior Manager — Solution Architect, AIMLOps & Data Science | Capgemini, Singapore | Nov 2021 – May 2024 |
 | Data Analytics & Science Manager — Human Capital | Keppel Corporation | Jan – Apr 2021 |
 | Senior Data Scientist — Data & AI CoE | Deloitte Consulting | Jan 2018 – Nov 2020 |
+| Data Analytics & Data Scientist — during NUS study | Jan 2017 – Dec 2017 |
 | Enterprise Solution Software Engineer (R&D) — Telecom | MyRepublic | Aug 2016 – Jan 2017 |
 | Enterprise Software Developer (R&D) — Banking & Insurance | Lexmark Enterprise Software | Oct 2012 – Feb 2016 |
 | Signal Processing Engineer (R&D) — Biomedical | Nitto Denko Asia Technical Centre | May 2011 – Sep 2012 |
@@ -180,7 +181,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 | Research Engineer — Data Storage | DSI–A*STAR | May 2006 – Apr 2008 |
 | Design Engineer (R&D) — Communication & Power | Panasonic | Oct 2005 – Apr 2006 |
 | Service & Process Engineer — Semiconductor | ASM | Nov 2004 – Apr 2006 |
-| R&D Engineer (Assistant Manager) — Power & Communication | Duwon Electronics, Yangon | Aug 2001 – May 2003 |
+| R&D Engineer(Assistant Manager) — Power & Communication | Duwon Electronics, Yangon | Aug 2001 – May 2003 |
 
 **Enterprise highlights:** MLOps Architect for unstructured data at Global Top Bank · Data-Ingestion Engineering at Top Asia Bank · AI and GenAI platforms for a major Japanese bank and insurers · AWS Volunteer Management System for the Singapore government · Organizational Network Analytics and Workforce Optimization at Deloitte.
 
