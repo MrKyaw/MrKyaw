@@ -227,13 +227,14 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 
 ### Soft Skills
 
-| Area | Capability |
+| Area | Evidence of practice |
 |---|---|
-| **Technical Leadership** | Architecture direction · trade-off analysis · build-versus-buy decisions · AI-native SDLC · POCQ governance · research-to-production translation · technical mentoring |
-| **People Leadership** | Team leadership · coaching · performance accountability · knowledge sharing · distributed collaboration · change leadership · psychological safety |
-| **Delivery & Strategy** | Roadmaps · prioritization · milestone planning · risk management · operational readiness · stakeholder alignment · cost/quality/latency decisions · pilot-to-production sequencing |
-| **Customer Engineering** | Discovery workshops · consultative solutioning · proof-of-value delivery · executive communication · adoption enablement · feedback loops · cross-functional partnership |
-| **Evidence-Based Judgment** | Reproducible validation · explicit limitations · production/prototype/research separation · human oversight · privacy and security by design |
+| **Technical Leadership** | Player-coach ownership from discovery and architecture through hands-on implementation, evaluation, deployment, observability, and continuous improvement. |
+| **Architecture & Governance** | Cost/quality/latency trade-offs, build-versus-buy decisions, POCQ governance, shared platform contracts, permission boundaries, and fail-closed quality gates. |
+| **People Leadership** | Team leadership, mentoring, coaching, delivery accountability, knowledge sharing, and collaboration across engineering, product, operations, security, compliance, and domain teams. |
+| **Delivery & Strategy** | Roadmaps, prioritization, milestone planning, risk management, operational readiness, rollback-aware delivery, and pilot-to-production sequencing. |
+| **Customer Engineering** | Discovery workshops, consultative solutioning, proof-of-value delivery, stakeholder enablement, executive communication, and feedback-driven adoption. |
+| **Research-to-Production Translation** | Converts research and experiments into governed, testable prototypes while separating production systems, prototypes, research, simulations, and vendor claims. |
 
 </details>
 
