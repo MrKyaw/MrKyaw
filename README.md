@@ -131,7 +131,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
   **Prod Demo:https://www.youtube.com/watch?v=t1VeDEsoe8E&t=40s**
 - **Optimum Inference Route(https://github.com/MrKyaw/opt-infer-route) -> Ongoing Paper** with Japan Team Member,
   **Prod Demo:https://www.youtube.com/watch?v=-dk9cu**
-- **Smart Compute Fabric(https://github.com/MrKyaw/smart-compute-fabric) -> Ongoing Paper**, 
+- **PRIME Intelligence Fabric(https://github.com/MrKyaw/smart-compute-fabric) -> Ongoing Paper**, 
   **Prod Demo:https://www.youtube.com/watch?v=udMPFU_n81g&t=14s**
 
 **Academic Service:** Project Supervision; Research Reviewer, *Digital Health:https://journals.plos.org/globalpublichealth/* (July 2026–present)
