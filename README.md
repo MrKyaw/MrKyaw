@@ -203,20 +203,32 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 </details>
 
 <details>
-<summary><strong>🧰 Toolbox</strong></summary>
+<summary><strong>🧠 Core Competencies</strong></summary>
+
+### Hard Skills
 
 | Area | Technologies |
 |---|---|
-| **AI/ML Techniques** | Multi-agent orchestration · agentic RAG · prompt engineering · tool calling · semantic retrieval · model routing · fine-tuning · reinforcement learning · self-supervised learning · transformers · vision transformers · RNNs · CNNs · classification · regression · clustering · NLP |
-| **LLMs & Agent Frameworks** | OpenAI/GPT · Claude · Gemini · Llama · Qwen · LangChain · LangGraph · Deep Agents · OpenRouter · Ollama · Model Context Protocol (MCP) |
-| **AI Governance & Evaluation** | Role-based access control · permission gates · human approval workflows · adversarial review · guardrails · evidence-grounded responses · reproducible benchmarks · quality gates · audit trails |
-| **AI/ML Libraries & Platforms** | TensorFlow · PyTorch · Keras · NLTK · OpenCV · ONNX Runtime · YOLO · DINO · Databricks · Dataiku |
-| **Programming Languages & Application Development** | Python · Java · C# · C++ · R · Scala · PySpark · Rust · TypeScript · JavaScript · SQL · FastAPI · React · Next.js · REST APIs · WebSockets · WebAssembly |
-| **Data Engineering & Governance** | Apache Kafka · Apache Flink · Informatica · Hive · Impala · event-driven pipelines · streaming analytics · data reconciliation · BigID · Collibra |
-| **Databases, Retrieval & Caching** | PostgreSQL · pgvector · Qdrant · MySQL · MongoDB · Redis · vector search · exact, semantic, and prefix caching |
-| **Cloud & Infrastructure** | AWS EC2 · S3 · Lambda · Aurora · Azure Virtual Machines · AKS · Azure Machine Learning · Google Cloud Storage · BigQuery · Colab · Docker · Kubernetes |
-| **Observability, Analytics & Cost Optimization** | Prometheus · Grafana · Langfuse · MLflow · distributed tracing · cost ledgers · inference budget controls · Tableau · Power BI · Google Analytics |
-| **Development & Quality Tools** | Git · GitHub Actions · Jenkins · pytest · Ruff · mypy · Postman · SoapUI · Visual Studio · PyCharm · CI/CD workflows across Linux, Windows, and macOS |
+| **Generative & Agentic AI** | Multi-agent orchestration · LangGraph · LangChain · Deep Agents · RAG · MCP · tool calling · prompt engineering · intent classification · model routing · OpenAI/GPT · Claude · Gemini · Llama · Qwen · Ollama |
+| **AI Governance & Evaluation** | RBAC · permission gates · human approval workflows · adversarial review · guardrails · evidence-grounded responses · DeepEval · golden datasets · Agent-as-a-Judge · trajectory evaluation · citation integrity · red-team testing · fail-closed release gates |
+| **Machine Learning & Deep Learning** | PyTorch · TensorFlow · Keras · scikit-learn · transformers · vision transformers · CNNs · RNNs · self-supervised learning · reinforcement learning · fine-tuning · computer vision · NLP |
+| **Application & API Engineering** | Python · Rust · Java · C# · C++ · TypeScript · JavaScript · SQL · FastAPI · React · Next.js · REST APIs · WebSockets · WebAssembly |
+| **Data Engineering & Distributed Systems** | Kafka · Flink · Spark · PySpark · Informatica · Hive · Impala · event-driven pipelines · streaming analytics · reconciliation · data contracts · lineage |
+| **Databases, Retrieval & Caching** | PostgreSQL · pgvector · Qdrant · MySQL · MongoDB · Redis · vector search · semantic retrieval · exact caching · prefix caching |
+| **Cloud, Platform & Infrastructure** | AWS EC2 · S3 · Lambda · Aurora · Azure VM · AKS · Azure ML · Google Cloud Storage · BigQuery · Docker · Kubernetes · Terraform |
+| **Heterogeneous Compute & Scheduling** | CPU/GPU/NPU/QPU interfaces · workload-aware scheduling · quota enforcement · fair admission · container lifecycle control · explainable resource decisions |
+| **Observability, MLOps & AI FinOps** | Prometheus · Grafana · Langfuse · MLflow · Tempo · distributed tracing · cost ledgers · inference budgets · model-performance monitoring |
+| **Quality Engineering & Delivery Tooling** | Git · GitHub Actions · Jenkins · pytest · Ruff · mypy · Postman · SoapUI · CI/CD · contract testing · end-to-end testing · reproducible benchmark harnesses |
+
+### Soft Skills
+
+| Area | Capability |
+|---|---|
+| **Technical Leadership** | Architecture direction · trade-off analysis · build-versus-buy decisions · AI-native SDLC · POCQ governance · research-to-production translation · technical mentoring |
+| **People Leadership** | Team leadership · coaching · performance accountability · knowledge sharing · distributed collaboration · change leadership · psychological safety |
+| **Delivery & Strategy** | Roadmaps · prioritization · milestone planning · risk management · operational readiness · stakeholder alignment · cost/quality/latency decisions · pilot-to-production sequencing |
+| **Customer Engineering** | Discovery workshops · consultative solutioning · proof-of-value delivery · executive communication · adoption enablement · feedback loops · cross-functional partnership |
+| **Evidence-Based Judgment** | Reproducible validation · explicit limitations · production/prototype/research separation · human oversight · privacy and security by design |
 
 </details>
 
