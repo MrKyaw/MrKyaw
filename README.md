@@ -219,6 +219,11 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 | **Heterogeneous Compute & Scheduling** | CPU/GPU/NPU/QPU interfaces · workload-aware scheduling · quota enforcement · fair admission · container lifecycle control · explainable resource decisions |
 | **Observability, MLOps & AI FinOps** | Prometheus · Grafana · Langfuse · MLflow · Tempo · distributed tracing · cost ledgers · inference budgets · model-performance monitoring |
 | **Quality Engineering & Delivery Tooling** | Git · GitHub Actions · Jenkins · pytest · Ruff · mypy · Postman · SoapUI · CI/CD · contract testing · end-to-end testing · reproducible benchmark harnesses |
+| **Analytical Integration & Feature Access** | Typed Python SDK/CLI/HTTP APIs · analytical ingestion · vector retrieval · cited RAG · historical feature access |
+| **Identity, Tenancy & Security Architecture** | Keycloak/OIDC · tenant isolation · quota enforcement · encrypted durable runs · OTP/JWT · least-privilege MCP boundaries · Zeek · MITRE ATT&CK |
+| **Rust/WASM & Marketplace Systems** | Rust REST/MCP gateways · Next.js/WASM frontends · Rust agent patterns · MCP search, pricing, fraud, and recommendation tools |
+| **Real-Time Voice & Speech** | WebRTC-oriented conversational patterns · speech-to-text · Burmese speech research · multimodal voice pipelines · Pipecat call-handling work |
+| **Reverse-Engineering Awareness** | MCP-based binary/application analysis exposure for evidence-aware retrieval patterns; emerging knowledge, not claimed as production experience |
 
 ### Soft Skills
 
