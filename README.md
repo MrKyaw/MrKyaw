@@ -238,22 +238,6 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 
 </details>
 
-<details>
-<summary><strong>🧭 Leadership & Delivery</strong></summary>
-
-| Area | Evidence of practice |
-|---|---|
-| **Technical Leadership** | Player-coach ownership from discovery and architecture through hands-on implementation, evaluation, deployment, observability, and continuous improvement. |
-| **Architecture & Governance** | Cost/quality/latency trade-offs, build-versus-buy decisions, POCQ governance, shared platform contracts, permission boundaries, and fail-closed quality gates. |
-| **People Leadership** | Team leadership, mentoring, coaching, delivery accountability, knowledge sharing, and collaboration across engineering, product, operations, security, compliance, and domain teams. |
-| **Delivery & Strategy** | Roadmaps, prioritization, milestone planning, risk management, operational readiness, rollback-aware delivery, and pilot-to-production sequencing. |
-| **Customer Engineering** | Discovery workshops, consultative solutioning, proof-of-value delivery, stakeholder enablement, executive communication, and feedback-driven adoption. |
-| **Research-to-Production Translation** | Converts research and experiments into governed, testable prototypes while separating production systems, prototypes, research, simulations, and vendor claims. |
-
-</details>
-
----
-
 ## 🧑‍🏫 Teaching, Mentoring & Community
 
 - **Part-Time Lecturer:** University of London · Murdoch University (Kaplan) · Metis · MAGES Institute · Lithan · Nanyang Technological University 
