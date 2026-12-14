@@ -24,7 +24,7 @@
 
 > **I turn regulated, high-stakes business problems into production AI systems — with the evaluation, observability, and governance for reliable enterprise operations.**
 
-| 14+ years AI/ML & data science | 23+ years engineering · ~7 industries | 25× Edge AI speed-up | 5 publications · 2025–26 | 200+ professionals upskilled |
+| 10+ years AI/ML & data science | 20+ years engineering · ~7 industries | 17× Edge AI speed-up | 5 publications · 2025–26 | 200+ professionals upskilled |
 |:---:|:---:|:---:|:---:|:---:|
 
 ---
