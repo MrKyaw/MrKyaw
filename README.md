@@ -163,7 +163,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 ---
 
 <details>
-<summary><strong>💼 Experience — 23+ years across ~7 industries</strong></summary>
+<summary><strong>💼 Experience — 20+ years across ~7 industries</strong></summary>
 
 | Role | Organization | Period |
 |---|---|---|
