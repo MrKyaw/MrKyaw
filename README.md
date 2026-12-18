@@ -189,6 +189,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 
 <details>
 <summary><strong>🎓 Education & credentials</strong></summary>
+  
 **Education**
 | Credential | Institution | Detail |
 |---|---|---|
@@ -198,7 +199,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 | **MSc, Signal Processing** | Nanyang Technological University, Singapore | 2003–2005 |
 | **BE, Electronics** | Yangon Technological University, Myanmar | 1994–2001 · GPA 4.91/5 · First Class Honours |
 
-**Certifications:** 
+**Certifications** 
 | Credential | Status | Detail |
 |---|---|---|
 | **Dataiku / Databricks** | Completed | 2023 |
