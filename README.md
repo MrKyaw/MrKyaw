@@ -189,7 +189,7 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 
 <details>
 <summary><strong>🎓 Education & credentials</strong></summary>
-
+**Education**
 | Credential | Institution | Detail |
 |---|---|---|
 | **MEng, Automation & Smart Systems** | McMaster University, Canada | 2024–2025 · GPA 3.94/4 |
@@ -198,7 +198,17 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 | **MSc, Signal Processing** | Nanyang Technological University, Singapore | 2003–2005 |
 | **BE, Electronics** | Yangon Technological University, Myanmar | 1994–2001 · GPA 4.91/5 · First Class Honours |
 
-**Certifications:** AWS Certified Cloud Architect · NICF PMP · Dataiku / Databricks · Big Data Analytics with Hadoop & Spark · DevOps CI/CD with Jenkins, Ansible & Kubernetes
+**Certifications:** 
+| Credential | Status | Detail |
+|---|---|---|
+| **Dataiku / Databricks** | Completed | 2023 |
+| **AWS Certified Cloud Architect** | Completed| 2022 |
+| **NICF PMP** | Completed | 2018 |
+| **GH-700 – Enhancing Operational Efficiency with Agentic AI** | Ongoing |  |
+| **NVIDIA AI Infrastructure and Operations (AIIO)** | Ongoing |  |
+| **AWS Cyber Security** | Ongoing |  |
+| **Claude Certified Architect – Foundations** | Ongoing |  |
+
 
 </details>
 
