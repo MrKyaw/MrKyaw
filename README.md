@@ -124,15 +124,15 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
 **Leading Solutions in progress**
 
 - **QuantEdge MultiAgents Intelligent Decision Platform(https://github.com/MrKyaw/QEMIDP) -> Ongoing Paper** with US Team Member,
-  **Prod Demo:https://www.youtube.com/watch?v=FSbSjKluvzM&t=5s**
+  **Prod Demo:https://www.youtube.com/watch?v=FSbSjKluvzM&list=PLGIiXzpcwblo**
 - **Cyber Security MCP(https://github.com/MrKyaw/sigsentinel) -> Reviewed Paper** with Canada Team Member,
-  **Prod Demo:https://www.youtube.com/watch?v=iv-jO5xo7mY&t=5s**
+  **Prod Demo:[https://www.youtube.com/watch?v=iv-jO5xo7mY&t=5s](https://www.youtube.com/watch?v=iv-jO5xo7mY&list=PLW_i4M9kkpFM)**
 - **Trustworthy Agent Factory(https://github.com/MrKyaw/trustworthy-agent-factory) -> Ongoing Paper** with India Team Member,
-  **Prod Demo:https://www.youtube.com/watch?v=t1VeDEsoe8E&t=40s**
+  **Prod Demo:https://www.youtube.com/watch?v=t1VeDEsoe8E&list=PLPIg-tdpLsHA**
 - **Optimum Inference Route(https://github.com/MrKyaw/opt-infer-route) -> Ongoing Paper** with Japan Team Member,
-  **Prod Demo:https://www.youtube.com/watch?v=-dk9cu**
-- **PRIME Intelligence Fabric(https://github.com/MrKyaw/smart-compute-fabric) -> Ongoing Paper**, 
-  **Prod Demo:https://www.youtube.com/watch?v=udMPFU_n81g&t=14s**
+  **Prod Demo:https://www.youtube.com/watch?v=-dk9cu2dV2w&list=PLI-HwSLJMOLw**
+- **PRIME Intelligence Fabric(https://github.com/MrKyaw/prime-intelligence-fabric, https://github.com/MrKyaw/resource-intelligence-fabric, https://github.com/MrKyaw/smart-compute-fabric) -> Ongoing Paper**, 
+  **Prod Demo:https://www.youtube.com/watch?v=udMPFU_n81g&list=PLd-xgmzKFIUc**
 
 **Academic Service:** Project Supervision; Research Reviewer, *Digital Health:https://journals.plos.org/globalpublichealth/* (July 2026–present)
 
