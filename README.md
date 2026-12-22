@@ -131,7 +131,36 @@ Selected delivery outcomes and implementation checks. Test-gate results are iden
   **Prod Demo:https://www.youtube.com/watch?v=t1VeDEsoe8E&list=PLPIg-tdpLsHA**
 - **Optimum Inference Route(https://github.com/MrKyaw/opt-infer-route) -> Ongoing Paper** with Japan Team Member,
   **Prod Demo:https://www.youtube.com/watch?v=-dk9cu2dV2w&list=PLI-HwSLJMOLw**
-- **PRIME Autonomous Intelligence Fabric(https://github.com/MrKyaw/prime-autonomous-intelligence-fabric, https://github.com/MrKyaw/resource-intelligence-fabric, https://github.com/MrKyaw/smart-compute-fabric) -> Ongoing Paper**, 
+<details>
+<summary><strong>PRIME Autonomous Intelligence Fabric</strong></summary>
+
+A governed intelligence architecture connecting autonomous orchestration, product decisions, engineering delivery, data, routing, runtime operations, security, economics, learning, edge, quantum, and ecosystem deployment.
+
+| # | Intelligence fabric | Focus |
+|---:|---|---|
+| 1 | Autonomous Intelligence Orchestrator | Governed agents, workflows, tools, and approvals |
+| 2 | PRIME Intelligence Core | Reasoning, policy, memory, evaluation, and governance |
+| 3 | Product Decision Intelligence | Product discovery, prioritization, and decision support |
+| 4 | Engineering Intelligence Fabrics | Software delivery, testing, review, and remediation |
+| 5 | Data Intelligence Fabrics | Ingestion, retrieval, features, provenance, and evidence |
+| 6 | Router Intelligence Fabrics | Model, tool, workload, and cost-aware routing |
+| 7 | Intelligent AI Gateway | APIs, tenancy, permissions, quotas, and observability |
+| 8 | Runtime Intelligence Fabrics | Agent execution, durable runs, scheduling, and operations |
+| 9 | Security Intelligence Fabrics | Detection, risk fusion, policy, and response |
+| 10 | Economic Intelligence Fabrics | Cost accounting, budgets, FinOps, and value optimization |
+| 11 | Operational Intelligence Fabrics | Monitoring, reliability, and incident response |
+| 12 | Learning Intelligence Fabrics | Evaluation, feedback, experimentation, and improvement |
+| 13 | Edge Computing Intelligence Fabrics | CPU/GPU/NPU/WASM edge execution |
+| 14 | Quantum Computing Intelligence Fabrics | Simulation, pulse modelling, and research workflows |
+| 15 | Ecosystem Deployment Fabrics | Release, integration, and adoption paths |
+
+**Related implementations:** [Resource Intelligence Fabric](https://github.com/MrKyaw/resource-intelligence-fabric) · [Smart Compute Fabric](https://github.com/MrKyaw/smart-compute-fabric) · [OptInferRoute](https://github.com/MrKyaw/opt-infer-route) · [Trustworthy Agent Factory](https://github.com/MrKyaw/trustworthy-agent-factory)
+
+**Status:** Architecture and implementation program in progress · [Production demonstration](https://www.youtube.com/watch?v=udMPFU_n81g&list=PLd-xgmzKFIUc)
+
+</details>
+
+
   **Prod Demo:https://www.youtube.com/watch?v=udMPFU_n81g&list=PLd-xgmzKFIUc**
 
 **Academic Service:** Project Supervision; Research Reviewer, *Digital Health:https://journals.plos.org/globalpublichealth/* (July 2026–present)
